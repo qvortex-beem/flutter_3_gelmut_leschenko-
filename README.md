@@ -1,17 +1,26 @@
-# flutter_lab3_app
+# лаба №3 flutter
 
-A new Flutter project.
+**описание:** изучили как менять виджеты в зависимости от действий пользователя, разбили один файл на несколько файлов-классов для гибкости
 
-## Getting Started
+**авторы:** лещенко гельмут исп-233
 
-This project is a starting point for a Flutter application.
+**стек и версии:** Flutter 3.x.x; Dart 3.x.x; Платформа: Web (Chrome);
+IDE: VS Code
 
-A few resources to get you started if this is your first Flutter project:
+![](img/step6_gelmut_leschenko.png)
 
-- [Learn Flutter](https://docs.flutter.dev/get-started/learn-flutter)
-- [Write your first Flutter app](https://docs.flutter.dev/get-started/codelab)
-- [Flutter learning resources](https://docs.flutter.dev/reference/learning-resources)
+```bash
+git clone https://наш репо/ ваш репо
+cd ваш репо
+flutter pub get
+flutter run -d chrome
+```
 
-For help getting started with Flutter development, view the
-[online documentation](https://docs.flutter.dev/), which offers tutorials,
-samples, guidance on mobile development, and a full API reference.
+## ответы на вопросы
+
+1. мы выносим все в отдельные файлы для гибкости и незагромождения основного файла
+1. это объект, который содержит информацию о положении виджета в
+   дереве. Flutter передаёт его автоматически при каждой перерисовке. Пока он нам не
+   нужен напрямую, но метод без него работать не будет.
+1. StatelessWidget обновляется только при перезапуске приложения, а StatefulWidget при каждом действии пользователя
+1. для эффективности
